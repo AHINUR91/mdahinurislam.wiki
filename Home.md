@@ -1,0 +1,3 @@
+Welcome to the mdahinurislam wiki!
+Md. Ahinur Islam is a doctoral scholar in the Department of Political Science at North Eastern Hill University (NEHU) in Shillong, India. His research focuses on Internally Displaced Persons (IDPs) from a human security perspective. Prior to his Ph.D., he completed an M.Phil. at Assam University, Silchar. He also has three years of experience as an Assistant Professor at Paschim Guwahati Mahavidyalaya in Guwahati, teaching both undergraduate and postgraduate students.
+In addition to his academic roles, Md. Ahinur Islam has contributed to research publications. Notably, he presented on the human security of riverbank erosion-related IDPs in Assam's Dhubri District in January 2025.
